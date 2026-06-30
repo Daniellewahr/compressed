@@ -1,0 +1,27 @@
+:root {
+  --pink: #ff4fa3;
+  --pink-soft: #ffd3e8;
+  --pink-light: #ffe8f4;
+  --blue: #4d8dff;
+  --blue-soft: #d7e7ff;
+  --orange: #ff9f2f;
+  --orange-soft: #ffd3a3;
+  --cream: #fff8ed;
+  --white: #fffefb;
+  --ink: #2b171d;
+
+  --shadow: 8px 8px 0 rgba(43, 23, 29, 0.15);
+  --shadow-small: 4px 4px 0 rgba(43, 23, 29, 0.16);
+
+  --radius-lg: 24px;
+  --radius-md: 18px;
+  --page-pad: clamp(20px, 5vw, 72px);
+
+  --space-1: 8px;
+  --space-2: 12px;
+  --space-3: 18px;
+  --space-4: 24px;
+  --space-5: 36px;
+  --space-6: 56px;
+  --space-7: 80px;
+}

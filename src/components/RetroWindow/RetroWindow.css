@@ -1,0 +1,47 @@
+.retro-window {
+  overflow: hidden;
+  background: rgba(255, 254, 251, 0.82);
+  border: 3px solid var(--ink);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+
+.retro-window-top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 42px;
+  padding: 10px 14px;
+  border-bottom: 3px solid var(--ink);
+  background: var(--pink);
+}
+
+.retro-window--blue .retro-window-top {
+  background: var(--blue);
+}
+
+.retro-window--orange .retro-window-top {
+  background: var(--orange);
+}
+
+.retro-dots {
+  display: flex;
+  gap: 7px;
+}
+
+.retro-dots span {
+  width: 12px;
+  height: 12px;
+  background: var(--cream);
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+}
+
+.retro-window-body {
+  padding: var(--space-4);
+}
+
+.retro-window--compact .retro-window-body {
+  padding: var(--space-3);
+  font-weight: 900;
+}

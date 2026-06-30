@@ -1,0 +1,136 @@
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+  gap: var(--space-5);
+  align-items: center;
+  min-height: 82vh;
+  padding: var(--space-7) var(--page-pad) var(--space-6);
+}
+
+.hero-copy p {
+  max-width: 680px;
+  margin-top: var(--space-3);
+}
+
+.hero-actions {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-top: var(--space-4);
+}
+
+.button {
+  display: inline-flex;
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  padding: 13px 18px;
+  font-weight: 900;
+  box-shadow: var(--shadow-small);
+}
+
+.button-primary {
+  background: var(--orange);
+}
+
+.button-secondary {
+  background: var(--blue-soft);
+}
+
+/* .pip-card {
+  display: grid;
+  grid-template-columns: 84px 1fr;
+  gap: var(--space-3);
+  align-items: center;
+} */
+
+/* .pip-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+
+  width: 280px;
+  padding: 1rem 1.25rem;
+
+  border: 2px solid var(--border);
+  border-radius: 12px;
+
+  background: var(--card-bg);
+} */
+
+.pip-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+
+  width: 300px;
+  min-height: 180px;
+
+  padding: 1.25rem;
+}
+
+.pip-card-duck {
+  display: grid;
+  place-items: center;
+  width: 300px;
+  height: 200px;
+  background: var(--pink-soft);
+  border: 3px solid var(--ink);
+  border-radius: 24px;
+  font-size: 44px;
+}
+
+/* .pip-sprite {
+  width: 96px;
+  height: 96px;
+
+  background-image: url("/pip/pip-idle.png");
+  background-repeat: no-repeat;
+
+  /* 16 frames across × 96px display size */
+/* background-size: 1536px 96px;
+
+  image-rendering: pixelated;
+
+  animation: pipIdle 1s steps(16) infinite;
+}
+
+@keyframes pipIdle {
+  from {
+    background-position: 0 0;
+  }
+
+  to {
+    background-position: -1536px 0;
+  }
+} */
+
+.pip-sprite {
+  width: 128px;
+  height: 128px;
+
+  background-image: url("/pip/pip-idle.png");
+  background-repeat: no-repeat;
+
+  /* 16 frames × 128px */
+  background-size: 2048px 128px;
+
+  image-rendering: pixelated;
+
+  animation: pipIdle 1s steps(16) infinite;
+}
+
+@keyframes pipIdle {
+  from {
+    background-position: 0 0;
+  }
+
+  to {
+    background-position: -2048px 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+}

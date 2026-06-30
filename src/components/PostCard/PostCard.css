@@ -1,0 +1,47 @@
+.post-card {
+  position: relative;
+  min-height: 320px;
+  padding: var(--space-4);
+  background: rgba(255, 254, 251, 0.84);
+  border: 3px solid var(--ink);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-7px) rotate(-1deg);
+}
+
+.post-card-icon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: var(--space-3);
+  background: var(--pink-soft);
+  border: 3px solid var(--ink);
+  border-radius: 18px;
+  color: var(--orange);
+  font-size: 28px;
+}
+
+.post-card-tag {
+  margin-bottom: var(--space-2);
+  color: var(--blue);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 13px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.post-card h3 {
+  margin-bottom: var(--space-3);
+}
+
+.post-card a {
+  display: inline-flex;
+  margin-top: var(--space-3);
+  font-weight: 900;
+  color: var(--pink);
+}

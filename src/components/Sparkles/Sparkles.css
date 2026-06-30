@@ -1,0 +1,28 @@
+.sparkles {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.sparkles span {
+  position: absolute;
+  color: var(--orange);
+  font-size: 24px;
+  opacity: 0.55;
+  animation: sparkle-float 12s linear infinite;
+}
+
+.sparkles span:nth-child(1) { left: 8%; top: 20%; animation-delay: 0s; }
+.sparkles span:nth-child(2) { left: 22%; top: 72%; animation-delay: -2s; color: var(--pink); }
+.sparkles span:nth-child(3) { left: 48%; top: 12%; animation-delay: -4s; color: var(--blue); }
+.sparkles span:nth-child(4) { left: 74%; top: 65%; animation-delay: -6s; }
+.sparkles span:nth-child(5) { left: 88%; top: 24%; animation-delay: -8s; color: var(--pink); }
+.sparkles span:nth-child(6) { left: 60%; top: 86%; animation-delay: -10s; color: var(--blue); }
+
+@keyframes sparkle-float {
+  0% { transform: translateY(0) rotate(0deg) scale(0.8); opacity: 0.2; }
+  50% { transform: translateY(-22px) rotate(16deg) scale(1.15); opacity: 0.75; }
+  100% { transform: translateY(0) rotate(0deg) scale(0.8); opacity: 0.2; }
+}
